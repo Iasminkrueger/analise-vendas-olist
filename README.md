@@ -13,7 +13,6 @@ Analisar os dados de vendas do e-commerce Olist, permitindo visualizar o faturam
 ## Ferramentas utilizadas
 
 - **Power BI Desktop:** criação do dashboard e das visualizações interativas.
-- **GitHub:** versionamento e compartilhamento dos arquivos do projeto.
 
 ## Indicadores analisados
 
